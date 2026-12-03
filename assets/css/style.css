@@ -1,0 +1,149 @@
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f4f5f7;
+    font-family: Arial, sans-serif;
+}
+
+/* Heading */
+
+.page-heading {
+    background-color: white;
+    padding: 22px 30px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.page-heading h2 {
+    font-weight: 700;
+    margin-bottom: 5px;
+    color: #292d32;
+}
+
+.page-heading p {
+    margin-bottom: 0;
+    color: #888;
+}
+
+.page-heading i {
+    font-size: 38px;
+    color: #e67e22;
+}
+
+/* Section Heading */
+
+.section-heading {
+    margin-bottom: 20px;
+}
+
+.section-heading h4 {
+    font-size: 20px;
+    font-weight: 700;
+    color: #292d32;
+}
+
+.section-heading p {
+    color: #888;
+    margin-bottom: 0;
+    font-size: 14px;
+}
+
+/* Form */
+
+.food-form {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+label {
+    font-weight: 600;
+    color: #555;
+}
+
+.form-control {
+    height: 43px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.form-control:focus {
+    border-color: #e67e22;
+    box-shadow: none;
+}
+
+/* Add Button */
+
+.btn-add {
+    background-color: #e67e22;
+    color: white;
+    height: 43px;
+    font-weight: 600;
+    border-radius: 5px;
+}
+
+.btn-add:hover {
+    background-color: #cf6d18;
+    color: white;
+}
+
+/* Table */
+
+.food-table {
+    background-color: white;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.table {
+    margin-bottom: 0;
+}
+
+.table thead {
+    background-color: #343a40;
+    color: white;
+}
+
+.table thead th {
+    padding: 14px 10px;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.table tbody td {
+    vertical-align: middle;
+    font-size: 13px;
+    padding: 12px;
+}
+
+.table tbody tr:hover {
+    background-color: #f8f9fa;
+}
+
+.table .btn {
+    padding: 6px 11px;
+}
+
+/* Mobile */
+
+@media(max-width: 768px) {
+
+    .page-heading h2 {
+        font-size: 22px;
+    }
+
+    .food-form,
+    .food-table {
+        padding: 15px;
+    }
+
+}
+

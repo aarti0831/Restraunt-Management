@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <link rel="stylesheet" href="./assets/css/style.css">
+
+    <title>Restaurant Management</title>
+</head>
+
+<body>
+
+<div class="container-fluid px-4 mt-4">
+
+    <!-- Heading -->
+
+    <div class="page-heading mb-4">
+        <div>
+            <h2>Restaurant Management</h2>
+            <p>Manage your restaurant food items</p>
+        </div>
+
+        <i class="fa-solid fa-utensils"></i>
+    </div>
+
+
+    <!-- Form Section -->
+
+    <div class="food-form mb-4">
+
+        <div class="section-heading">
+            <h4>Add New Food Item</h4>
+            <p>Enter food details below</p>
+        </div>
+
+        <form id="restForm">
+
+            <div class="row">
+
+                <div class="col-md-4">
+                    <div class="form-group">
+                        <label>Food Name</label>
+                        <input type="text" class="form-control" id="foodname" placeholder="Enter food name" required>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="form-group">
+                        <label>Category</label>
+                        <select class="form-control" id="category" required>
+                            <option value="">Select Category</option>
+                            <option>Fast Food</option>
+                            <option>South Indian</option>
+                            <option>Chinese</option>
+                            <option>Italian</option>
+                            <option>Main Course</option>
+                            <option>Dessert</option>
+                        </select>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="form-group">
+                        <label>Price</label>
+                        <input type="number" class="form-control" id="price" placeholder="Enter price" required>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="form-group">
+                        <label>Quantity</label>
+                        <input type="number" class="form-control" id="quantity" placeholder="Enter quantity" required>
+                    </div>
+                </div>
+
+                <div class="col-md-4">
+                    <div class="form-group">
+                        <label>Restaurant Name</label>
+                        <input type="text" class="form-control" id="restaurant" placeholder="Enter restaurant name" required>
+                    </div>
+                </div>
+
+                <div class="col-md-4 d-flex align-items-center">
+
+                    <button type="submit" id="submitbtn"
+                        class="btn btn-add btn-block mt-2">
+                        <i class="fa-solid fa-plus"></i>
+                        Add Food
+                    </button>
+
+                    <button type="button" id="updatebtn"
+                        class="btn btn-warning btn-block mt-2 d-none">
+                        Update Food
+                    </button>
+
+                </div>
+
+            </div>
+
+        </form>
+
+    </div>
+
+
+     <!-- Table Section  -->
+
+    <div class="food-table">
+
+        <div class="section-heading">
+            <h4>Food Menu List</h4>
+            <p>All available food items</p>
+        </div>
+
+        <div class="table-responsive">
+
+            <table class="table table-bordered text-center">
+
+                <thead>
+                    <tr>
+                        <th>Sr.No</th>
+                        <th>Food Name</th>
+                        <th>Category</th>
+                        <th>Price</th>
+                        <th>Quantity</th>
+                        <th>Restaurant Name</th>
+                        <th>Edit</th>
+                        <th>Delete</th>
+                    </tr>
+                </thead>
+
+                <tbody id="restContainer"></tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+</div>
+
+<script src="./assets/js/app.js"></script>
+
+</body>
+</html>
+
